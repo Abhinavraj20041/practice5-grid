@@ -61,7 +61,6 @@ main{
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
     padding: 10px;
 }
 
@@ -246,14 +245,17 @@ main{
 }
 
 .top-center2 i{
+    margin: 25px 20px 25px 50px;
     font-size: 20px;
-    margin: 10px;
 }
 
+
 .top-center2 p:hover{
-    border: 2px solid rgb(190, 218, 78) ;
+    background-color: gray;
     padding: 8px;
-    border-radius: 10px;
+    border-radius: 30px;
+    
+    
 }
 
 .bottom-right{
@@ -364,6 +366,7 @@ main{
     background-color: black;
     color: white;
 }
+
 
 
 
